@@ -18,3 +18,28 @@ Let's discover what happens once our app is loaded.
 - Once our app is `nohost` ready we render our project inside a router to determine how the `route or url` handling will happen in our project. Ultimately we will display another components which is `MainPage.tsx`.
 
 That's all that happens in our App.tsx
+
+
+***
+
+
+MainPage.tsx is the file where all the components of rnbw are present. And a lot of stuff happens here, which is all responsible for setting up everything about the app.
+
+Rnbw is basically split into 4 parts.
+- Actions Panel (sidebar)
+- CodeView (Code editor allowing to edit content of the supported files)
+- StageView (Visual representation of the files that can be rendered. Currently only `.html` is supported.)
+- Command Dialog or cmdk (A dialog box which open with some shortcuts such as `J:jumpstart, A:add something, W:do something)
+
+> Action Panel, CodeView and StageView are all resizable panels.
+
+ActionsPanel further has currently 3 more components:
+- NavigatorPanel (Displays the title of the project and works as a toggle for WorkspaceTreeView expand and collapsing)
+- WorkspaceTreeView (Displays all the content of the project folder in a tree view)
+- NodeTreeView (Displays the all the nodes of the html file currently opened in the tree view)
+
+***
+There are some miscellaneous components for a good ux.
+- Loader (to show the progress of various operations like file loading, file saving, etc)
+- Notification (to provide user with updates on some warnings, error, etc)
+
