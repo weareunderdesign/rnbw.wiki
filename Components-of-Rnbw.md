@@ -8,3 +8,4 @@ Here are the core packages and libraries that we have used to develop rnbw.
 * Redux - (for global state management)
 * parse5 - (for parsing the html string and creating a html tree out of it)
 * react-complex-tree - (for creating tree like fileview, nodeview, etc)
+
